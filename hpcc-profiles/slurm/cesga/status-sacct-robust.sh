@@ -37,7 +37,7 @@ fi
 if [[ $output =~ ^(COMPLETED).* ]]
 then
   echo success
-elif [[ $output =~ ^(RUNNING|PENDING|COMPLETING|CONFIGURING|SUSPENDED|REQUEUED|STAGE_OUT).* ]]).* ]]
+elif [[ $output =~ ^(RUNNING|PENDING|COMPLETING|CONFIGURING|SUSPENDED|REQUEUED|STAGE_OUT).* ]]
 then
   echo running
 else
